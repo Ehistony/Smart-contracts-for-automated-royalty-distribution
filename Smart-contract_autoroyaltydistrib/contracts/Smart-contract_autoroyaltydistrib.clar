@@ -120,7 +120,6 @@
     (ok true)
   )
 )
-
 ;; Activate a recipient
 (define-public (activate-recipient (recipient principal))
   (let ((recipient-data (unwrap! (map-get? recipients recipient) err-not-found)))
