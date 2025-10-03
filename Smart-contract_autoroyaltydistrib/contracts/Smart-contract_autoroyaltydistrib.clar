@@ -191,7 +191,6 @@
     (ok distribution-id)
   )
 )
-
 ;; Set minimum distribution amount
 (define-public (set-minimum-distribution-amount (amount uint))
   (begin
