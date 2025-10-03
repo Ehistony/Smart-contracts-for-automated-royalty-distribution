@@ -111,7 +111,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate a recipient
 (define-public (deactivate-recipient (recipient principal))
   (let ((recipient-data (unwrap! (map-get? recipients recipient) err-not-found)))
