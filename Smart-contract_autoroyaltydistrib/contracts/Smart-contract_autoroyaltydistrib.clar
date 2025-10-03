@@ -148,7 +148,6 @@
     (ok source-id)
   )
 )
-
 ;; Distribute to a single recipient
 (define-private (distribute-to-recipient (recipient principal) (amount uint))
   (let ((recipient-data (unwrap! (map-get? recipients recipient) err-not-found)))
