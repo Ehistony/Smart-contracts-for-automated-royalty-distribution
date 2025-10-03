@@ -168,7 +168,6 @@
     )
   )
 )
-
 ;; Manual distribution trigger
 (define-public (trigger-distribution (recipients-list (list 20 principal)))
   (let (
