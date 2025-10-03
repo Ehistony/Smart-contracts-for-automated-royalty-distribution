@@ -101,7 +101,6 @@
     (ok true)
   )
 )
-
 ;; Update recipient percentage
 (define-public (update-recipient-percentage (recipient principal) (new-percentage uint))
   (let ((recipient-data (unwrap! (map-get? recipients recipient) err-not-found)))
