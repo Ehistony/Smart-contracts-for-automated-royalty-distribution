@@ -129,7 +129,6 @@
     (ok true)
   )
 )
-
 ;; Record revenue from a source
 (define-public (record-revenue (source-name (string-ascii 50)) (amount uint))
   (let ((source-id (var-get next-source-id)))
